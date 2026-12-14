@@ -1,0 +1,13 @@
+scenario,strategy,late_drops,accuracy,latency
+E1 ordered,Static 2s,0.0,100.0,2.08
+E1 ordered,Static 5s,0.0,100.0,1.61
+E1 ordered,Static 10s,0.0,100.0,1.44
+E1 ordered,Adaptive,0.0,100.0,1.53
+E2 moderate,Static 2s,1129.4,88.12,1.5
+E2 moderate,Static 5s,474.8,94.82,1.53
+E2 moderate,Static 10s,147.0,98.34,1.67
+E2 moderate,Adaptive,971.0,89.62,1.62
+E3 high,Static 2s,3738.8,65.56,1.61
+E3 high,Static 5s,1569.2,83.85,1.38
+E3 high,Static 10s,494.0,94.59,1.59
+E3 high,Adaptive,1095.4,88.36,1.65
